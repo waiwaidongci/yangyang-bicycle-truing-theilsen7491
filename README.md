@@ -55,6 +55,29 @@ Theil–Sen 在训练集标准化测量后，从至多 1,500 个确定性子样�
 
 审批发布后，工位管理员输入可预约的车圈件数 `capacity`，按交车倒计时、预留分钟数、工单 ID 依次切分候排工单，返回每种台架的预约量、累计台架分钟、溢出数量和进站复测编号。默认演示包含 150 个实绩和 30 个候排工单，候排横摆大于既有范围的两项应进复测清单。用 `capacity=0` 检查清单为空且保留复测编号。
 
+## 先松调辐帽配对试验（新法单治理）
+
+车坊要验证“先松调辐帽”能否省几分钟。`src/domain/trial.py` 把交接口径实现为不依赖数据库的确定性纯函数，`/api/trials` 提供台账、门槛、许可时间线与断网对账，迁移 `002_trial_schema.sql` 自动建表。
+
+1. **就近配对**：`POST /api/trials` 用已审批发布的 `run_id`（`GET /api/runs/{id}/release` 的 `artifact.records`，估时取 `predicted_bench_minutes`），或直接给 `rims`。车圈先按 `bench_kind` 分组，组内按获批估时、轮号排序后相邻配对（一维最近邻完美匹配）；同组奇数枚的末位进 `unpaired`，不参与抽签。
+2. **每对抽签**：`seed`（默认 `20261202`）驱动 `random.Random` 逐对取币，每对一枚授 `new`（先松调辐帽）、一枚授 `old`（常规），结果含 `coin` 与 `new_side`，同种子完全复算。
+3. **换法照实记、省时按抽签**：`POST /api/trials/{id}/switches` 记录中途换法；门槛统计始终用抽签分组的配对对比（ITT）。按实际做法分组的 `per_protocol` 区间只作参考，不改变放行结论。
+4. **缺工时区间与放行门槛**：`POST /api/trials/{id}/work-records` 回传分钟工时；未回轮按 `[0,3]` 小时即 `[0,180]` 分钟界定，逐对传播 `d = t_old - t_new`（正=新法省时）的精确区间，再对配对取均值。整批平均省时**下界严格为正**（`lower_bound_minutes > 0`，恰为 0 不放行）才写入 `grant` 许可事件、试验转 `active`。
+5. **晚到更正与停发**：`POST /api/trials/{id}/corrections` 追加更正台账（保留 `previous_minutes` 与说明）并重算；下界不再为正时自动追加 `revoke` 事件、状态转 `halted`，此后 `POST /api/trials/{id}/orders` 一律返回 `409 issuance_stopped`。许可事件构成时间线，支持任意时点回读；若更正后下界重新为正，会再次 `grant`。
+6. **断网开工与合并回读**：新法单先 `POST .../orders` 开具（必须当前许可有效）、`POST .../orders/{order_no}/claim` 领取；断网后凭已领单记录开工时点，联网用 `POST /api/trials/{id}/sync` 合并。合并按**开工时点**重放许可时间线：开工时许可有效则 `confirmed`（凭原单确认），开工时已停发（含开工时点等于停发时点）则 `needs_review` 进入复核队列。`reviewer` 通过 `POST /api/trials/{id}/review-items/{order_no}/resolve` 写 `confirm_original` 或 `void_order`（说明 8–600 字）。
+
+读接口对任意登录角色开放；创建试验、工时/更正/换法、开单/领取/合并需 `analyst`；复核处置需 `reviewer`。`GET /api/trials/{id}` 返回设计、最新 ITT 报告（含每对区间）、许可时间线当前态、轮次、台账、换法、工单与复核队列；`GET /api/workflow` 的 `trial` 段同步列出规则参数。
+
+### 规则复算与验证
+
+```bash
+cd backend
+python -m pytest tests/                 # 33 项：配对/抽签/区间门槛/时间线/对账 + HTTP 契约
+python scripts/trial_demo.py          # 用 W6 真实估时走完整班次，产出 ../trial-output/
+```
+
+`scripts/trial_demo.py` 复用 `fixture.sample_rows()` 与 Theil–Sen 评估得到 30 条获批估时，固定种子配对出 14 对（`wheel-171`、`wheel-153` 奇数余量单列），演练“3 轮未回下界 −15.55 不放行 → 工时补齐下界 +8.70 放行 → 晚到更正 `wheel-180` 至 191.22 分钟使下界 −2.14 停发 → 6 张离线新法单按开工时点对账（3 确认 / 3 复核，含 15:10 整点边界）→ 复核处置”全链路，产物为 `/workspace/trial-output/trial-report.{json,md}`。输出目录可用环境变量 `TRIAL_DEMO_OUTPUT` 覆盖。
+
 ## 观测与算法
 
 每行均需提供批次内唯一的 `id`。范围、参数默认值和错误由 `/api/workflow` 与 API 共同约束。
@@ -73,8 +96,8 @@ Theil–Sen 在训练集标准化测量后，从至多 1,500 个确定性子样�
 
 ## 源码
 
-- `backend/src/domain/` 定义观测、算法、复核门槛和样本。
-- `backend/src/routes/`、`schemas/`、`services/`、`models/` 分别处理 HTTP、数据结构、业务和查询。
+- `backend/src/domain/` 定义观测、算法、复核门槛和样本；`trial.py` 是配对试验的纯规则内核（配对、抽签、缺工时区间、ITT 门槛、许可时间线、离线对账）。
+- `backend/src/routes/`、`schemas/`、`services/`、`models/` 分别处理 HTTP、数据结构、业务和查询；`trials.*` 为试验子系统，`backend/tests/` 覆盖规则与 HTTP 契约。
 - `backend/src/worker.py` 执行后台任务。PostgreSQL 保存队列和领取租约，Redis 加速唤醒并执行请求配额。
 - `backend/migrations/` 保存数据库约束。角色、作业状态及审核枚举同时见 `backend/src/enums.py`。
 

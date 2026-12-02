@@ -1,0 +1,1539 @@
+{
+  "scenario": "suowan-wheel-bench-W6 先松调辐帽配对试验（确定性演练）",
+  "generated_at": "2026-12-02T03:25:15.574689+00:00",
+  "seed": 20261202,
+  "data_basis": "获批估时来自 fixture 61129 的 180 行合成观测经 Theil-Sen 评估的 30 条候排记录",
+  "rule_parameters": {
+    "missing_hours_range": [
+      0,
+      3
+    ],
+    "missing_minutes_range": [
+      0,
+      180
+    ],
+    "gate": "lower_bound_minutes > 0 (strict)",
+    "analysis_grouping": "itt_by_lottery_assignment"
+  },
+  "pairing": {
+    "pair_count": 14,
+    "paired_rim_count": 28,
+    "bench_kind_counts": {
+      "deep-rim-stand": 15,
+      "standard-stand": 15
+    },
+    "unpaired": [
+      {
+        "rim_id": "wheel-171",
+        "bench_kind": "deep-rim-stand",
+        "estimate_minutes": 49.50883,
+        "reason": "odd_count_within_bench_kind",
+        "out_of_range": false
+      },
+      {
+        "rim_id": "wheel-153",
+        "bench_kind": "standard-stand",
+        "estimate_minutes": 57.616351,
+        "reason": "odd_count_within_bench_kind",
+        "out_of_range": true
+      }
+    ],
+    "pairs": [
+      {
+        "pair_id": "P001",
+        "bench_kind": "deep-rim-stand",
+        "estimate_gap_minutes": 2.522329,
+        "members": [
+          {
+            "rim_id": "wheel-174",
+            "estimate_minutes": 26.669394,
+            "sort_index": 0,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-173",
+            "estimate_minutes": 29.191723,
+            "sort_index": 1,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 0,
+          "new_side": "left"
+        },
+        "new_rim_id": "wheel-174",
+        "old_rim_id": "wheel-173"
+      },
+      {
+        "pair_id": "P002",
+        "bench_kind": "deep-rim-stand",
+        "estimate_gap_minutes": 4.739609,
+        "members": [
+          {
+            "rim_id": "wheel-162",
+            "estimate_minutes": 33.399883,
+            "sort_index": 2,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-165",
+            "estimate_minutes": 38.139492,
+            "sort_index": 3,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 1,
+          "new_side": "right"
+        },
+        "new_rim_id": "wheel-165",
+        "old_rim_id": "wheel-162"
+      },
+      {
+        "pair_id": "P003",
+        "bench_kind": "deep-rim-stand",
+        "estimate_gap_minutes": 1.193975,
+        "members": [
+          {
+            "rim_id": "wheel-172",
+            "estimate_minutes": 40.310252,
+            "sort_index": 4,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-157",
+            "estimate_minutes": 41.504227,
+            "sort_index": 5,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 0,
+          "new_side": "left"
+        },
+        "new_rim_id": "wheel-172",
+        "old_rim_id": "wheel-157"
+      },
+      {
+        "pair_id": "P004",
+        "bench_kind": "deep-rim-stand",
+        "estimate_gap_minutes": 0.741933,
+        "members": [
+          {
+            "rim_id": "wheel-163",
+            "estimate_minutes": 42.037239,
+            "sort_index": 6,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-166",
+            "estimate_minutes": 42.779172,
+            "sort_index": 7,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 0,
+          "new_side": "left"
+        },
+        "new_rim_id": "wheel-163",
+        "old_rim_id": "wheel-166"
+      },
+      {
+        "pair_id": "P005",
+        "bench_kind": "deep-rim-stand",
+        "estimate_gap_minutes": 0.146811,
+        "members": [
+          {
+            "rim_id": "wheel-177",
+            "estimate_minutes": 44.504458,
+            "sort_index": 8,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-156",
+            "estimate_minutes": 44.651269,
+            "sort_index": 9,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 0,
+          "new_side": "left"
+        },
+        "new_rim_id": "wheel-177",
+        "old_rim_id": "wheel-156"
+      },
+      {
+        "pair_id": "P006",
+        "bench_kind": "deep-rim-stand",
+        "estimate_gap_minutes": 0.448791,
+        "members": [
+          {
+            "rim_id": "wheel-159",
+            "estimate_minutes": 46.512662,
+            "sort_index": 10,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-160",
+            "estimate_minutes": 46.961453,
+            "sort_index": 11,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 0,
+          "new_side": "left"
+        },
+        "new_rim_id": "wheel-159",
+        "old_rim_id": "wheel-160"
+      },
+      {
+        "pair_id": "P007",
+        "bench_kind": "deep-rim-stand",
+        "estimate_gap_minutes": 0.942765,
+        "members": [
+          {
+            "rim_id": "wheel-180",
+            "estimate_minutes": 47.456784,
+            "sort_index": 12,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-168",
+            "estimate_minutes": 48.399549,
+            "sort_index": 13,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 0,
+          "new_side": "left"
+        },
+        "new_rim_id": "wheel-180",
+        "old_rim_id": "wheel-168"
+      },
+      {
+        "pair_id": "P008",
+        "bench_kind": "standard-stand",
+        "estimate_gap_minutes": 1.16952,
+        "members": [
+          {
+            "rim_id": "wheel-151",
+            "estimate_minutes": 24.448846,
+            "sort_index": 0,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-152",
+            "estimate_minutes": 25.618366,
+            "sort_index": 1,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 1,
+          "new_side": "right"
+        },
+        "new_rim_id": "wheel-152",
+        "old_rim_id": "wheel-151"
+      },
+      {
+        "pair_id": "P009",
+        "bench_kind": "standard-stand",
+        "estimate_gap_minutes": 5.907545,
+        "members": [
+          {
+            "rim_id": "wheel-175",
+            "estimate_minutes": 27.30078,
+            "sort_index": 2,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-167",
+            "estimate_minutes": 33.208325,
+            "sort_index": 3,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 1,
+          "new_side": "right"
+        },
+        "new_rim_id": "wheel-167",
+        "old_rim_id": "wheel-175"
+      },
+      {
+        "pair_id": "P010",
+        "bench_kind": "standard-stand",
+        "estimate_gap_minutes": 0.271583,
+        "members": [
+          {
+            "rim_id": "wheel-169",
+            "estimate_minutes": 35.687885,
+            "sort_index": 4,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-158",
+            "estimate_minutes": 35.959468,
+            "sort_index": 5,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 0,
+          "new_side": "left"
+        },
+        "new_rim_id": "wheel-169",
+        "old_rim_id": "wheel-158"
+      },
+      {
+        "pair_id": "P011",
+        "bench_kind": "standard-stand",
+        "estimate_gap_minutes": 0.096964,
+        "members": [
+          {
+            "rim_id": "wheel-164",
+            "estimate_minutes": 36.268591,
+            "sort_index": 6,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-178",
+            "estimate_minutes": 36.365555,
+            "sort_index": 7,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 1,
+          "new_side": "right"
+        },
+        "new_rim_id": "wheel-178",
+        "old_rim_id": "wheel-164"
+      },
+      {
+        "pair_id": "P012",
+        "bench_kind": "standard-stand",
+        "estimate_gap_minutes": 1.451539,
+        "members": [
+          {
+            "rim_id": "wheel-170",
+            "estimate_minutes": 37.209664,
+            "sort_index": 8,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-176",
+            "estimate_minutes": 38.661203,
+            "sort_index": 9,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 0,
+          "new_side": "left"
+        },
+        "new_rim_id": "wheel-170",
+        "old_rim_id": "wheel-176"
+      },
+      {
+        "pair_id": "P013",
+        "bench_kind": "standard-stand",
+        "estimate_gap_minutes": 1.831495,
+        "members": [
+          {
+            "rim_id": "wheel-179",
+            "estimate_minutes": 42.420163,
+            "sort_index": 10,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-155",
+            "estimate_minutes": 44.251658,
+            "sort_index": 11,
+            "lottery_side": "right",
+            "out_of_range": false
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 0,
+          "new_side": "left"
+        },
+        "new_rim_id": "wheel-179",
+        "old_rim_id": "wheel-155"
+      },
+      {
+        "pair_id": "P014",
+        "bench_kind": "standard-stand",
+        "estimate_gap_minutes": 8.449355,
+        "members": [
+          {
+            "rim_id": "wheel-154",
+            "estimate_minutes": 48.735551,
+            "sort_index": 12,
+            "lottery_side": "left",
+            "out_of_range": false
+          },
+          {
+            "rim_id": "wheel-161",
+            "estimate_minutes": 57.184906,
+            "sort_index": 13,
+            "lottery_side": "right",
+            "out_of_range": true
+          }
+        ],
+        "lottery": {
+          "seed": 20261202,
+          "coin": 0,
+          "new_side": "left"
+        },
+        "new_rim_id": "wheel-154",
+        "old_rim_id": "wheel-161"
+      }
+    ]
+  },
+  "stages": [
+    {
+      "name": "partial_returns_3_missing",
+      "at": "2026-12-02T09:30:00+00:00",
+      "evaluation": {
+        "basis": "itt_by_lottery_assignment",
+        "metric": "mean_pair_saving_minutes",
+        "sign_convention": "positive_means_new_method_saves_minutes",
+        "pair_count": 14,
+        "rim_count": 28,
+        "missing_hours_range": [
+          0.0,
+          3.0
+        ],
+        "missing_minutes_range": [
+          0.0,
+          180.0
+        ],
+        "missing_rim_ids": [
+          "wheel-162",
+          "wheel-172",
+          "wheel-174"
+        ],
+        "missing_pair_count": 3,
+        "lower_bound_minutes": -15.550714,
+        "upper_bound_minutes": 23.020714,
+        "midpoint_minutes": 3.735,
+        "point_estimate_minutes": 3.735,
+        "total_lower_minutes": -217.71,
+        "total_upper_minutes": 322.29,
+        "pair_intervals": [
+          {
+            "pair_id": "P001",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-174",
+            "old_rim_id": "wheel-173",
+            "new_minutes": null,
+            "old_minutes": 28.74,
+            "lower_minutes": -151.26,
+            "upper_minutes": 28.74,
+            "midpoint_minutes": -61.26,
+            "point_minutes": -61.26,
+            "new_missing": true,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P002",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-165",
+            "old_rim_id": "wheel-162",
+            "new_minutes": 30.94,
+            "old_minutes": null,
+            "lower_minutes": -30.94,
+            "upper_minutes": 149.06,
+            "midpoint_minutes": 59.06,
+            "point_minutes": 59.06,
+            "new_missing": false,
+            "old_missing": true
+          },
+          {
+            "pair_id": "P003",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-172",
+            "old_rim_id": "wheel-157",
+            "new_minutes": null,
+            "old_minutes": 43.9,
+            "lower_minutes": -136.1,
+            "upper_minutes": 43.9,
+            "midpoint_minutes": -46.1,
+            "point_minutes": -46.1,
+            "new_missing": true,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P004",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-163",
+            "old_rim_id": "wheel-166",
+            "new_minutes": 34.7,
+            "old_minutes": 43.49,
+            "lower_minutes": 8.79,
+            "upper_minutes": 8.79,
+            "midpoint_minutes": 8.79,
+            "point_minutes": 8.79,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P005",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-177",
+            "old_rim_id": "wheel-156",
+            "new_minutes": 31.82,
+            "old_minutes": 43.56,
+            "lower_minutes": 11.74,
+            "upper_minutes": 11.74,
+            "midpoint_minutes": 11.74,
+            "point_minutes": 11.74,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P006",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-159",
+            "old_rim_id": "wheel-160",
+            "new_minutes": 37.29,
+            "old_minutes": 43.87,
+            "lower_minutes": 6.58,
+            "upper_minutes": 6.58,
+            "midpoint_minutes": 6.58,
+            "point_minutes": 6.58,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P007",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-180",
+            "old_rim_id": "wheel-168",
+            "new_minutes": 39.46,
+            "old_minutes": 46.52,
+            "lower_minutes": 7.06,
+            "upper_minutes": 7.06,
+            "midpoint_minutes": 7.06,
+            "point_minutes": 7.06,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P008",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-152",
+            "old_rim_id": "wheel-151",
+            "new_minutes": 14.97,
+            "old_minutes": 23.45,
+            "lower_minutes": 8.48,
+            "upper_minutes": 8.48,
+            "midpoint_minutes": 8.48,
+            "point_minutes": 8.48,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P009",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-167",
+            "old_rim_id": "wheel-175",
+            "new_minutes": 22.1,
+            "old_minutes": 26.8,
+            "lower_minutes": 4.7,
+            "upper_minutes": 4.7,
+            "midpoint_minutes": 4.7,
+            "point_minutes": 4.7,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P010",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-169",
+            "old_rim_id": "wheel-158",
+            "new_minutes": 31.34,
+            "old_minutes": 36.78,
+            "lower_minutes": 5.44,
+            "upper_minutes": 5.44,
+            "midpoint_minutes": 5.44,
+            "point_minutes": 5.44,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P011",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-178",
+            "old_rim_id": "wheel-164",
+            "new_minutes": 21.7,
+            "old_minutes": 37.91,
+            "lower_minutes": 16.21,
+            "upper_minutes": 16.21,
+            "midpoint_minutes": 16.21,
+            "point_minutes": 16.21,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P012",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-170",
+            "old_rim_id": "wheel-176",
+            "new_minutes": 33.73,
+            "old_minutes": 38.71,
+            "lower_minutes": 4.98,
+            "upper_minutes": 4.98,
+            "midpoint_minutes": 4.98,
+            "point_minutes": 4.98,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P013",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-179",
+            "old_rim_id": "wheel-155",
+            "new_minutes": 32.7,
+            "old_minutes": 44.93,
+            "lower_minutes": 12.23,
+            "upper_minutes": 12.23,
+            "midpoint_minutes": 12.23,
+            "point_minutes": 12.23,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P014",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-154",
+            "old_rim_id": "wheel-161",
+            "new_minutes": 41.19,
+            "old_minutes": 55.57,
+            "lower_minutes": 14.38,
+            "upper_minutes": 14.38,
+            "midpoint_minutes": 14.38,
+            "point_minutes": 14.38,
+            "new_missing": false,
+            "old_missing": false
+          }
+        ],
+        "gate": {
+          "rule": "lower_bound_minutes > 0",
+          "threshold": 0.0,
+          "strict": true,
+          "lower_bound_minutes": -15.550714,
+          "released": false,
+          "decision": "revoke"
+        }
+      },
+      "permission_events": [],
+      "issuance_attempt": {
+        "code": "issuance_stopped",
+        "message": "新法许可当前未生效（下界不再为正或尚未放行），停发新法单"
+      }
+    },
+    {
+      "name": "all_hours_returned_gate_passes",
+      "at": "2026-12-02T14:00:00+00:00",
+      "evaluation": {
+        "basis": "itt_by_lottery_assignment",
+        "metric": "mean_pair_saving_minutes",
+        "sign_convention": "positive_means_new_method_saves_minutes",
+        "pair_count": 14,
+        "rim_count": 28,
+        "missing_hours_range": [
+          0.0,
+          3.0
+        ],
+        "missing_minutes_range": [
+          0.0,
+          180.0
+        ],
+        "missing_rim_ids": [],
+        "missing_pair_count": 0,
+        "lower_bound_minutes": 8.697143,
+        "upper_bound_minutes": 8.697143,
+        "midpoint_minutes": 8.697143,
+        "point_estimate_minutes": 8.697143,
+        "total_lower_minutes": 121.76,
+        "total_upper_minutes": 121.76,
+        "pair_intervals": [
+          {
+            "pair_id": "P001",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-174",
+            "old_rim_id": "wheel-173",
+            "new_minutes": 19.16,
+            "old_minutes": 28.74,
+            "lower_minutes": 9.58,
+            "upper_minutes": 9.58,
+            "midpoint_minutes": 9.58,
+            "point_minutes": 9.58,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P002",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-165",
+            "old_rim_id": "wheel-162",
+            "new_minutes": 30.94,
+            "old_minutes": 34.96,
+            "lower_minutes": 4.02,
+            "upper_minutes": 4.02,
+            "midpoint_minutes": 4.02,
+            "point_minutes": 4.02,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P003",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-172",
+            "old_rim_id": "wheel-157",
+            "new_minutes": 36.33,
+            "old_minutes": 43.9,
+            "lower_minutes": 7.57,
+            "upper_minutes": 7.57,
+            "midpoint_minutes": 7.57,
+            "point_minutes": 7.57,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P004",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-163",
+            "old_rim_id": "wheel-166",
+            "new_minutes": 34.7,
+            "old_minutes": 43.49,
+            "lower_minutes": 8.79,
+            "upper_minutes": 8.79,
+            "midpoint_minutes": 8.79,
+            "point_minutes": 8.79,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P005",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-177",
+            "old_rim_id": "wheel-156",
+            "new_minutes": 31.82,
+            "old_minutes": 43.56,
+            "lower_minutes": 11.74,
+            "upper_minutes": 11.74,
+            "midpoint_minutes": 11.74,
+            "point_minutes": 11.74,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P006",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-159",
+            "old_rim_id": "wheel-160",
+            "new_minutes": 37.29,
+            "old_minutes": 43.87,
+            "lower_minutes": 6.58,
+            "upper_minutes": 6.58,
+            "midpoint_minutes": 6.58,
+            "point_minutes": 6.58,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P007",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-180",
+            "old_rim_id": "wheel-168",
+            "new_minutes": 39.46,
+            "old_minutes": 46.52,
+            "lower_minutes": 7.06,
+            "upper_minutes": 7.06,
+            "midpoint_minutes": 7.06,
+            "point_minutes": 7.06,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P008",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-152",
+            "old_rim_id": "wheel-151",
+            "new_minutes": 14.97,
+            "old_minutes": 23.45,
+            "lower_minutes": 8.48,
+            "upper_minutes": 8.48,
+            "midpoint_minutes": 8.48,
+            "point_minutes": 8.48,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P009",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-167",
+            "old_rim_id": "wheel-175",
+            "new_minutes": 22.1,
+            "old_minutes": 26.8,
+            "lower_minutes": 4.7,
+            "upper_minutes": 4.7,
+            "midpoint_minutes": 4.7,
+            "point_minutes": 4.7,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P010",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-169",
+            "old_rim_id": "wheel-158",
+            "new_minutes": 31.34,
+            "old_minutes": 36.78,
+            "lower_minutes": 5.44,
+            "upper_minutes": 5.44,
+            "midpoint_minutes": 5.44,
+            "point_minutes": 5.44,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P011",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-178",
+            "old_rim_id": "wheel-164",
+            "new_minutes": 21.7,
+            "old_minutes": 37.91,
+            "lower_minutes": 16.21,
+            "upper_minutes": 16.21,
+            "midpoint_minutes": 16.21,
+            "point_minutes": 16.21,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P012",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-170",
+            "old_rim_id": "wheel-176",
+            "new_minutes": 33.73,
+            "old_minutes": 38.71,
+            "lower_minutes": 4.98,
+            "upper_minutes": 4.98,
+            "midpoint_minutes": 4.98,
+            "point_minutes": 4.98,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P013",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-179",
+            "old_rim_id": "wheel-155",
+            "new_minutes": 32.7,
+            "old_minutes": 44.93,
+            "lower_minutes": 12.23,
+            "upper_minutes": 12.23,
+            "midpoint_minutes": 12.23,
+            "point_minutes": 12.23,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P014",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-154",
+            "old_rim_id": "wheel-161",
+            "new_minutes": 41.19,
+            "old_minutes": 55.57,
+            "lower_minutes": 14.38,
+            "upper_minutes": 14.38,
+            "midpoint_minutes": 14.38,
+            "point_minutes": 14.38,
+            "new_missing": false,
+            "old_missing": false
+          }
+        ],
+        "gate": {
+          "rule": "lower_bound_minutes > 0",
+          "threshold": 0.0,
+          "strict": true,
+          "lower_bound_minutes": 8.697143,
+          "released": true,
+          "decision": "grant"
+        }
+      },
+      "permission_events": [
+        {
+          "type": "grant",
+          "at": "2026-12-02T14:00:00+00:00",
+          "reason": "all hours returned",
+          "ref": null
+        }
+      ]
+    },
+    {
+      "name": "late_correction_revokes",
+      "at": "2026-12-02T15:10:00+00:00",
+      "correction": {
+        "rim_id": "wheel-180",
+        "previous_minutes": 39.46,
+        "corrected_minutes": 191.22,
+        "crossing_formula": "x = t + total_lower + 30"
+      },
+      "evaluation": {
+        "basis": "itt_by_lottery_assignment",
+        "metric": "mean_pair_saving_minutes",
+        "sign_convention": "positive_means_new_method_saves_minutes",
+        "pair_count": 14,
+        "rim_count": 28,
+        "missing_hours_range": [
+          0.0,
+          3.0
+        ],
+        "missing_minutes_range": [
+          0.0,
+          180.0
+        ],
+        "missing_rim_ids": [],
+        "missing_pair_count": 0,
+        "lower_bound_minutes": -2.142857,
+        "upper_bound_minutes": -2.142857,
+        "midpoint_minutes": -2.142857,
+        "point_estimate_minutes": -2.142857,
+        "total_lower_minutes": -30.0,
+        "total_upper_minutes": -30.0,
+        "pair_intervals": [
+          {
+            "pair_id": "P001",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-174",
+            "old_rim_id": "wheel-173",
+            "new_minutes": 19.16,
+            "old_minutes": 28.74,
+            "lower_minutes": 9.58,
+            "upper_minutes": 9.58,
+            "midpoint_minutes": 9.58,
+            "point_minutes": 9.58,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P002",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-165",
+            "old_rim_id": "wheel-162",
+            "new_minutes": 30.94,
+            "old_minutes": 34.96,
+            "lower_minutes": 4.02,
+            "upper_minutes": 4.02,
+            "midpoint_minutes": 4.02,
+            "point_minutes": 4.02,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P003",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-172",
+            "old_rim_id": "wheel-157",
+            "new_minutes": 36.33,
+            "old_minutes": 43.9,
+            "lower_minutes": 7.57,
+            "upper_minutes": 7.57,
+            "midpoint_minutes": 7.57,
+            "point_minutes": 7.57,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P004",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-163",
+            "old_rim_id": "wheel-166",
+            "new_minutes": 34.7,
+            "old_minutes": 43.49,
+            "lower_minutes": 8.79,
+            "upper_minutes": 8.79,
+            "midpoint_minutes": 8.79,
+            "point_minutes": 8.79,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P005",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-177",
+            "old_rim_id": "wheel-156",
+            "new_minutes": 31.82,
+            "old_minutes": 43.56,
+            "lower_minutes": 11.74,
+            "upper_minutes": 11.74,
+            "midpoint_minutes": 11.74,
+            "point_minutes": 11.74,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P006",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-159",
+            "old_rim_id": "wheel-160",
+            "new_minutes": 37.29,
+            "old_minutes": 43.87,
+            "lower_minutes": 6.58,
+            "upper_minutes": 6.58,
+            "midpoint_minutes": 6.58,
+            "point_minutes": 6.58,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P007",
+            "bench_kind": "deep-rim-stand",
+            "new_rim_id": "wheel-180",
+            "old_rim_id": "wheel-168",
+            "new_minutes": 191.22,
+            "old_minutes": 46.52,
+            "lower_minutes": -144.7,
+            "upper_minutes": -144.7,
+            "midpoint_minutes": -144.7,
+            "point_minutes": -144.7,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P008",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-152",
+            "old_rim_id": "wheel-151",
+            "new_minutes": 14.97,
+            "old_minutes": 23.45,
+            "lower_minutes": 8.48,
+            "upper_minutes": 8.48,
+            "midpoint_minutes": 8.48,
+            "point_minutes": 8.48,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P009",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-167",
+            "old_rim_id": "wheel-175",
+            "new_minutes": 22.1,
+            "old_minutes": 26.8,
+            "lower_minutes": 4.7,
+            "upper_minutes": 4.7,
+            "midpoint_minutes": 4.7,
+            "point_minutes": 4.7,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P010",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-169",
+            "old_rim_id": "wheel-158",
+            "new_minutes": 31.34,
+            "old_minutes": 36.78,
+            "lower_minutes": 5.44,
+            "upper_minutes": 5.44,
+            "midpoint_minutes": 5.44,
+            "point_minutes": 5.44,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P011",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-178",
+            "old_rim_id": "wheel-164",
+            "new_minutes": 21.7,
+            "old_minutes": 37.91,
+            "lower_minutes": 16.21,
+            "upper_minutes": 16.21,
+            "midpoint_minutes": 16.21,
+            "point_minutes": 16.21,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P012",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-170",
+            "old_rim_id": "wheel-176",
+            "new_minutes": 33.73,
+            "old_minutes": 38.71,
+            "lower_minutes": 4.98,
+            "upper_minutes": 4.98,
+            "midpoint_minutes": 4.98,
+            "point_minutes": 4.98,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P013",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-179",
+            "old_rim_id": "wheel-155",
+            "new_minutes": 32.7,
+            "old_minutes": 44.93,
+            "lower_minutes": 12.23,
+            "upper_minutes": 12.23,
+            "midpoint_minutes": 12.23,
+            "point_minutes": 12.23,
+            "new_missing": false,
+            "old_missing": false
+          },
+          {
+            "pair_id": "P014",
+            "bench_kind": "standard-stand",
+            "new_rim_id": "wheel-154",
+            "old_rim_id": "wheel-161",
+            "new_minutes": 41.19,
+            "old_minutes": 55.57,
+            "lower_minutes": 14.38,
+            "upper_minutes": 14.38,
+            "midpoint_minutes": 14.38,
+            "point_minutes": 14.38,
+            "new_missing": false,
+            "old_missing": false
+          }
+        ],
+        "gate": {
+          "rule": "lower_bound_minutes > 0",
+          "threshold": 0.0,
+          "strict": true,
+          "lower_bound_minutes": -2.142857,
+          "released": false,
+          "decision": "revoke"
+        }
+      },
+      "permission_events": [
+        {
+          "type": "grant",
+          "at": "2026-12-02T14:00:00+00:00",
+          "reason": "all hours returned",
+          "ref": null
+        },
+        {
+          "type": "revoke",
+          "at": "2026-12-02T15:10:00+00:00",
+          "reason": "late work-hours correction ledgered",
+          "ref": "corr-wheel-180"
+        }
+      ],
+      "issuance_attempt": {
+        "order_no": "NWO-W6-DEMO-0007",
+        "code": "issuance_stopped",
+        "message": "新法许可当前未生效（下界不再为正或尚未放行），停发新法单",
+        "at": "2026-12-02T15:12:00+00:00"
+      }
+    }
+  ],
+  "switches": [
+    {
+      "rim_id": "wheel-156",
+      "assigned_method": "old",
+      "actual_method": "new",
+      "switch_count": 1,
+      "events": [
+        {
+          "rim_id": "wheel-156",
+          "to_method": "new",
+          "at": "2026-12-02T11:40:00+00:00",
+          "note": "旧法分组轮次尝试先松帽，记为中途换法"
+        }
+      ]
+    },
+    {
+      "rim_id": "wheel-165",
+      "assigned_method": "new",
+      "actual_method": "old",
+      "switch_count": 1,
+      "events": [
+        {
+          "rim_id": "wheel-165",
+          "to_method": "old",
+          "at": "2026-12-02T11:20:00+00:00",
+          "note": "该轮调辐帽曾夹死，现场中途换回常规顺序，照实记录"
+        }
+      ]
+    }
+  ],
+  "per_protocol_reference": {
+    "basis": "per_protocol_actual_method_reference_only",
+    "gate_uses": "itt_by_lottery_assignment",
+    "new_group": {
+      "rim_ids": [
+        "wheel-152",
+        "wheel-154",
+        "wheel-156",
+        "wheel-159",
+        "wheel-163",
+        "wheel-167",
+        "wheel-169",
+        "wheel-170",
+        "wheel-172",
+        "wheel-174",
+        "wheel-177",
+        "wheel-178",
+        "wheel-179",
+        "wheel-180"
+      ],
+      "mean_lower_minutes": 31.432143,
+      "mean_upper_minutes": 31.432143,
+      "known_count": 14,
+      "missing_count": 0
+    },
+    "old_group": {
+      "rim_ids": [
+        "wheel-151",
+        "wheel-155",
+        "wheel-157",
+        "wheel-158",
+        "wheel-160",
+        "wheel-161",
+        "wheel-162",
+        "wheel-164",
+        "wheel-165",
+        "wheel-166",
+        "wheel-168",
+        "wheel-173",
+        "wheel-175",
+        "wheel-176"
+      ],
+      "mean_lower_minutes": 38.326429,
+      "mean_upper_minutes": 38.326429,
+      "known_count": 14,
+      "missing_count": 0
+    },
+    "lower_bound_minutes": 6.894286,
+    "upper_bound_minutes": 6.894286
+  },
+  "permission_timeline": [
+    {
+      "type": "grant",
+      "at": "2026-12-02T14:00:00+00:00",
+      "reason": "all hours returned",
+      "ref": null
+    },
+    {
+      "type": "revoke",
+      "at": "2026-12-02T15:10:00+00:00",
+      "reason": "late work-hours correction ledgered",
+      "ref": "corr-wheel-180"
+    }
+  ],
+  "order_reconciliation": {
+    "merged_at": "2026-12-02T16:00:00+00:00",
+    "merge": {
+      "merged_count": 6,
+      "confirmed_orders": [
+        "NWO-W6-DEMO-0001",
+        "NWO-W6-DEMO-0003",
+        "NWO-W6-DEMO-0006"
+      ],
+      "review_order_ids": [
+        "NWO-W6-DEMO-0002",
+        "NWO-W6-DEMO-0004",
+        "NWO-W6-DEMO-0005"
+      ],
+      "results": [
+        {
+          "order_no": "NWO-W6-DEMO-0001",
+          "outcome": "confirmed",
+          "permission_active_at_start": true,
+          "started_at": "2026-12-02T15:00:00+00:00",
+          "reconciled_at": "2026-12-02T16:00:00+00:00",
+          "reason": "开工时点新法许可有效，凭原单确认"
+        },
+        {
+          "order_no": "NWO-W6-DEMO-0002",
+          "outcome": "needs_review",
+          "permission_active_at_start": false,
+          "started_at": "2026-12-02T15:20:00+00:00",
+          "reconciled_at": "2026-12-02T16:00:00+00:00",
+          "reason": "开工时点新法单已停发，移交复核"
+        },
+        {
+          "order_no": "NWO-W6-DEMO-0003",
+          "outcome": "confirmed",
+          "permission_active_at_start": true,
+          "started_at": "2026-12-02T15:09:00+00:00",
+          "reconciled_at": "2026-12-02T16:00:00+00:00",
+          "reason": "开工时点新法许可有效，凭原单确认"
+        },
+        {
+          "order_no": "NWO-W6-DEMO-0004",
+          "outcome": "needs_review",
+          "permission_active_at_start": false,
+          "started_at": "2026-12-02T15:10:00+00:00",
+          "reconciled_at": "2026-12-02T16:00:00+00:00",
+          "reason": "开工时点新法单已停发，移交复核"
+        },
+        {
+          "order_no": "NWO-W6-DEMO-0005",
+          "outcome": "needs_review",
+          "permission_active_at_start": false,
+          "started_at": "2026-12-02T15:25:00+00:00",
+          "reconciled_at": "2026-12-02T16:00:00+00:00",
+          "reason": "开工时点新法单已停发，移交复核"
+        },
+        {
+          "order_no": "NWO-W6-DEMO-0006",
+          "outcome": "confirmed",
+          "permission_active_at_start": true,
+          "started_at": "2026-12-02T15:05:00+00:00",
+          "reconciled_at": "2026-12-02T16:00:00+00:00",
+          "reason": "开工时点新法许可有效，凭原单确认"
+        }
+      ]
+    },
+    "orders": [
+      {
+        "order_no": "NWO-W6-DEMO-0001",
+        "trial_id": "w6-paired-pilot",
+        "pair_id": "P001",
+        "rim_id": "wheel-174",
+        "assigned_method": "new",
+        "status": "confirmed",
+        "issued_at": "2026-12-02T14:05:00+00:00",
+        "claimed_at": "2026-12-02T14:10:00+00:00",
+        "started_at": "2026-12-02T15:00:00+00:00",
+        "offline": true,
+        "reconciled_at": "2026-12-02T16:00:00+00:00",
+        "reconciliation": "confirmed",
+        "review_decision": null,
+        "review_note": null,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "created_by": "analyst-demo",
+        "duplicate": false
+      },
+      {
+        "order_no": "NWO-W6-DEMO-0002",
+        "trial_id": "w6-paired-pilot",
+        "pair_id": "P002",
+        "rim_id": "wheel-165",
+        "assigned_method": "new",
+        "status": "needs_review",
+        "issued_at": "2026-12-02T14:06:00+00:00",
+        "claimed_at": "2026-12-02T14:11:00+00:00",
+        "started_at": "2026-12-02T15:20:00+00:00",
+        "offline": true,
+        "reconciled_at": "2026-12-02T16:00:00+00:00",
+        "reconciliation": "needs_review",
+        "review_decision": null,
+        "review_note": null,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "created_by": "analyst-demo",
+        "duplicate": false
+      },
+      {
+        "order_no": "NWO-W6-DEMO-0003",
+        "trial_id": "w6-paired-pilot",
+        "pair_id": "P003",
+        "rim_id": "wheel-172",
+        "assigned_method": "new",
+        "status": "confirmed",
+        "issued_at": "2026-12-02T14:07:00+00:00",
+        "claimed_at": "2026-12-02T14:12:00+00:00",
+        "started_at": "2026-12-02T15:09:00+00:00",
+        "offline": true,
+        "reconciled_at": "2026-12-02T16:00:00+00:00",
+        "reconciliation": "confirmed",
+        "review_decision": null,
+        "review_note": null,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "created_by": "analyst-demo",
+        "duplicate": false
+      },
+      {
+        "order_no": "NWO-W6-DEMO-0004",
+        "trial_id": "w6-paired-pilot",
+        "pair_id": "P004",
+        "rim_id": "wheel-163",
+        "assigned_method": "new",
+        "status": "needs_review",
+        "issued_at": "2026-12-02T14:08:00+00:00",
+        "claimed_at": "2026-12-02T14:13:00+00:00",
+        "started_at": "2026-12-02T15:10:00+00:00",
+        "offline": true,
+        "reconciled_at": "2026-12-02T16:00:00+00:00",
+        "reconciliation": "needs_review",
+        "review_decision": null,
+        "review_note": null,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "created_by": "analyst-demo",
+        "duplicate": false
+      },
+      {
+        "order_no": "NWO-W6-DEMO-0005",
+        "trial_id": "w6-paired-pilot",
+        "pair_id": "P005",
+        "rim_id": "wheel-177",
+        "assigned_method": "new",
+        "status": "needs_review",
+        "issued_at": "2026-12-02T14:09:00+00:00",
+        "claimed_at": "2026-12-02T14:14:00+00:00",
+        "started_at": "2026-12-02T15:25:00+00:00",
+        "offline": true,
+        "reconciled_at": "2026-12-02T16:00:00+00:00",
+        "reconciliation": "needs_review",
+        "review_decision": null,
+        "review_note": null,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "created_by": "analyst-demo",
+        "duplicate": false
+      },
+      {
+        "order_no": "NWO-W6-DEMO-0006",
+        "trial_id": "w6-paired-pilot",
+        "pair_id": "P006",
+        "rim_id": "wheel-159",
+        "assigned_method": "new",
+        "status": "confirmed",
+        "issued_at": "2026-12-02T14:10:00+00:00",
+        "claimed_at": "2026-12-02T14:15:00+00:00",
+        "started_at": "2026-12-02T15:05:00+00:00",
+        "offline": true,
+        "reconciled_at": "2026-12-02T16:00:00+00:00",
+        "reconciliation": "confirmed",
+        "review_decision": null,
+        "review_note": null,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "created_by": "analyst-demo",
+        "duplicate": false
+      }
+    ],
+    "review_resolutions": [
+      {
+        "order_no": "NWO-W6-DEMO-0002",
+        "trial_id": "w6-paired-pilot",
+        "pair_id": "P002",
+        "rim_id": "wheel-165",
+        "assigned_method": "new",
+        "status": "voided",
+        "issued_at": "2026-12-02T14:06:00+00:00",
+        "claimed_at": "2026-12-02T14:11:00+00:00",
+        "started_at": "2026-12-02T15:20:00+00:00",
+        "offline": true,
+        "reconciled_at": "2026-12-02T16:00:00+00:00",
+        "reconciliation": "needs_review",
+        "review_decision": "void_order",
+        "review_note": "开工 15:20 晚于 15:10 停发令，离线单不能覆盖许可，作废。",
+        "reviewed_by": "reviewer-demo",
+        "reviewed_at": "2026-12-02T16:20:00+00:00",
+        "created_by": "analyst-demo",
+        "duplicate": false
+      },
+      {
+        "order_no": "NWO-W6-DEMO-0004",
+        "trial_id": "w6-paired-pilot",
+        "pair_id": "P004",
+        "rim_id": "wheel-163",
+        "assigned_method": "new",
+        "status": "confirmed",
+        "issued_at": "2026-12-02T14:08:00+00:00",
+        "claimed_at": "2026-12-02T14:13:00+00:00",
+        "started_at": "2026-12-02T15:10:00+00:00",
+        "offline": true,
+        "reconciled_at": "2026-12-02T16:00:00+00:00",
+        "reconciliation": "needs_review",
+        "review_decision": "confirm_original",
+        "review_note": "开工时点恰为 15:10:00，核对领单记录与设备时钟后确认在停发前作业，凭原单确认。",
+        "reviewed_by": "reviewer-demo",
+        "reviewed_at": "2026-12-02T16:20:00+00:00",
+        "created_by": "analyst-demo",
+        "duplicate": false
+      },
+      {
+        "order_no": "NWO-W6-DEMO-0005",
+        "trial_id": "w6-paired-pilot",
+        "pair_id": "P005",
+        "rim_id": "wheel-177",
+        "assigned_method": "new",
+        "status": "voided",
+        "issued_at": "2026-12-02T14:09:00+00:00",
+        "claimed_at": "2026-12-02T14:14:00+00:00",
+        "started_at": "2026-12-02T15:25:00+00:00",
+        "offline": true,
+        "reconciled_at": "2026-12-02T16:00:00+00:00",
+        "reconciliation": "needs_review",
+        "review_decision": "void_order",
+        "review_note": "开工 15:25 时许可已停，且无补批记录，移交复核后作废。",
+        "reviewed_by": "reviewer-demo",
+        "reviewed_at": "2026-12-02T16:20:00+00:00",
+        "created_by": "analyst-demo",
+        "duplicate": false
+      }
+    ]
+  },
+  "final_decision": {
+    "initial_release": true,
+    "after_late_correction": false,
+    "current_issuance": "stopped",
+    "confirmed_orders": [
+      "NWO-W6-DEMO-0001",
+      "NWO-W6-DEMO-0003",
+      "NWO-W6-DEMO-0006"
+    ],
+    "review_orders": [
+      "NWO-W6-DEMO-0002",
+      "NWO-W6-DEMO-0004",
+      "NWO-W6-DEMO-0005"
+    ]
+  }
+}

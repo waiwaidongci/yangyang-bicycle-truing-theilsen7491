@@ -4,6 +4,8 @@ from redis.exceptions import RedisError
 from psycopg import OperationalError
 from psycopg_pool import PoolTimeout
 
+from src.domain.trial import TrialRuleError
+
 
 class Problem(Exception):
     def __init__(self, status: int, code: str, detail: str):
@@ -27,5 +29,14 @@ async def unavailable(request: Request, _error) -> JSONResponse:
 
 def configure_errors(app) -> None:
     app.add_exception_handler(Problem, problem_response)
+
+    async def trial_rule_response(request: Request, error: TrialRuleError) -> JSONResponse:
+        status = 409 if error.code == "issuance_stopped" else 422
+        return JSONResponse(
+            {"code": error.code, "detail": error.message, "request_id": request.state.request_id},
+            status_code=status,
+        )
+
+    app.add_exception_handler(TrialRuleError, trial_rule_response)
     for error in (RedisError, OperationalError, PoolTimeout):
         app.add_exception_handler(error, unavailable)

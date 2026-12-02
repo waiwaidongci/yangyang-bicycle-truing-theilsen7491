@@ -13,7 +13,7 @@ from src.enums import Role
 from src.errors import configure_errors
 from src.middleware import limit_body, request_context
 from src.models import audit
-from src.routes import auth, datasets, reviews, runs
+from src.routes import auth, datasets, reviews, runs, trials
 from src.security import require
 
 
@@ -39,7 +39,7 @@ app = FastAPI(title=contract.TITLE, description=contract.WORKFLOW, version="1.0.
 configure_errors(app)
 app.middleware("http")(limit_body)
 app.middleware("http")(request_context)
-for router in (auth.router, datasets.router, runs.router, reviews.router):
+for router in (auth.router, datasets.router, runs.router, reviews.router, trials.router):
     app.include_router(router, prefix="/api")
 
 
@@ -60,6 +60,15 @@ def workflow():
         "observation": contract.Observation.model_json_schema(),
         "parameters": contract.Parameters.model_json_schema(),
         "handoff_rule": decision.RULE, "handoff_route": "/api/runs/{run_id}/release/wheel-bench-reservations",
+        "trial": {
+            "resource": "/api/trials",
+            "method": "同类台架按获批估时就近配对，每对抽签分派 new=先松调辐帽 / old=常规",
+            "itt": "省时按抽签分组统计；中途换法照实记录，仅作 per-protocol 参考",
+            "missing_hours_minutes": [0, 180],
+            "gate": "整批平均省时下界（缺工时按 0–3 小时传播）严格为正才放行新法",
+            "stop_rule": "晚到更正使下界不再为正即停发新法单",
+            "offline_rule": "已领新法单可断网开工；合并按开工时点回读许可，停发后开工的交复核",
+        },
     }
 
 
